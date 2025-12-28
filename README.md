@@ -1,6 +1,6 @@
 # Collaborators
 
-Project made with my fellow 42 students and friends: Quentin Alpesse (@QuintusAlp) & Anthony Gooldberg (@Anthoneau)
+Project made with my fellow 42 students and friends: Quentin Alpesse (@QuintusAlp) & Anthony Goldberg (@Anthoneau)
 
 # Configuration Files Guide
 
@@ -219,4 +219,4 @@ kill -9 <PID>
 
 ---
 
-**Created for 42 webserv project - October 2024**
+**Created for 42 webserv project - October 2025**
